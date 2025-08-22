@@ -1,41 +1,53 @@
-# Prerequisites
-*.d
+# # Prerequisites
+# *.d
 
-# Compiled Object files
-*.slo
-*.lo
-*.o
-*.obj
+# # Compiled Object files
+# *.slo
+# *.lo
+# *.o
+# *.obj
+# *.elf
 
-# Precompiled Headers
-*.gch
-*.pch
+# # Precompiled Headers
+# *.gch
+# *.pch
 
-# Linker files
-*.ilk
+# # Linker files
+# *.ilk
+# *.map
+# *.exp
 
-# Debugger Files
-*.pdb
+# # Debugger Files
+# *.pdb
 
-# Compiled Dynamic libraries
-*.so
-*.dylib
-*.dll
+# # Compiled Dynamic libraries
+# *.so
+# *.dylib
+# *.dll
 
-# Fortran module files
-*.mod
-*.smod
+# # Libraries
+# *.lib
+# *.a
+# *.la
+# *.lo
 
-# Compiled Static libraries
-*.lai
-*.la
-*.a
-*.lib
+# # Shared objects (inc. Windows DLLs)
+# *.so.*
 
-# Executables
-*.exe
-*.out
-*.app
+# # Fortran module files
+# *.mod
+# *.smod
 
-# debug information files
-*.dwo
+# # Compiled Static libraries
+# *.lai
+# *.la
+# *.a
+# *.lib
+
+# # Executables
+# *.exe
+# *.out
+# *.app
+
+# # debug information files
+# *.dwo
